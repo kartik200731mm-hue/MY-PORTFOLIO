@@ -55,13 +55,6 @@ Then open `http://localhost:4173` in your browser.
 
 ---
 
-## Deployment
-
-This repository is ready for zero-configuration static deployment on **Vercel**:
-
-1. Import `kartik200731mm-hue/MY-PORTFOLIO` on [vercel.com/new](https://vercel.com/new).
-2. Keep the **Framework Preset** as `Other` (no build step required).
-3. Click **Deploy**.
 
 ---
 
