@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartik Mathur — Aspiring Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Kartik Mathur, Aspiring Software Engineer and Computer Science undergraduate at Vellore Institute of Technology. Building AI agents and full-stack web applications."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#070a12",
+            "obsidian-light": "#080c14",
+            surface: "#0d111a",
+          },
+          fontFamily: {
+            display: ["Outfit", "sans-serif"],
+            sans: ["Inter", "sans-serif"],
+            mono: ["JetBrains Mono", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-[#070a12] text-zinc-100 font-sans antialiased selection:bg-white selection:text-[#070a12]">
+  <div id="scroll-progress" class="fixed top-0 left-0 z-50 h-[2px] w-0 bg-white/80 transition-[width] duration-75" aria-hidden="true"></div>
+  <div class="tech-grid pointer-events-none fixed inset-0 z-0" aria-hidden="true"></div>
+  <div class="radial-vignette pointer-events-none fixed inset-0 z-0" aria-hidden="true"></div>
+
+  <header class="fixed top-5 inset-x-0 z-40 px-4">
+    <nav
+      class="glass-pill mx-auto flex max-w-5xl items-center justify-between rounded-full px-4 py-2.5 sm:px-6"
+      aria-label="Primary Navigation"
+    >
+      <a
+        href="#top"
+        class="flex items-center gap-2.5 text-sm font-medium tracking-tight text-white"
+      >
+        <span
+          class="flex h-7 w-7 items-center justify-center rounded-full border border-white/15 bg-white/5 font-mono text-xs font-medium text-white"
+        >
+          KM
+        </span>
+        <span class="font-display font-semibold tracking-tight">Kartik Mathur</span>
+      </a>
+
+      <div class="hidden items-center gap-7 text-sm text-zinc-400 md:flex">
+        <a href="#work" class="nav-link transition-colors hover:text-white">Projects</a>
+        <a href="#skills" class="nav-link transition-colors hover:text-white">Skills</a>
+        <a href="#about" class="nav-link transition-colors hover:text-white">Background</a>
+        <a href="#contact" class="nav-link transition-colors hover:text-white">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <a
+          href="#contact"
+          class="hidden rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-[#070a12] transition-all duration-200 hover:bg-zinc-200 hover:scale-[1.02] sm:inline-flex"
+        >
+          Get in Touch
+        </a>
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/10 bg-white/5 text-zinc-300 transition hover:text-white md:hidden"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <div
+      id="mobile-menu"
+      class="glass-surface mx-auto mt-2 hidden max-w-5xl rounded-2xl p-4 md:hidden"
+    >
+      <div class="flex flex-col gap-2 text-sm text-zinc-300">
+        <a href="#work" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-white/5 hover:text-white">Projects</a>
+        <a href="#skills" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-white/5 hover:text-white">Skills</a>
+        <a href="#about" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-white/5 hover:text-white">Background</a>
+        <a href="#contact" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-white/5 hover:text-white">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="relative z-10">
+    <section class="mx-auto max-w-6xl px-5 pt-32 pb-20 sm:px-8 sm:pt-40 sm:pb-24">
+      <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-12">
+        <div class="lg:col-span-7">
+          <div
+            class="hero-enter mb-6 inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-[#0d111a]/90 px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-wider text-zinc-300"
+            style="--enter-delay: 0ms"
+          >
+            <span class="relative flex h-2 w-2">
+              <span class="status-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+            </span>
+            <span>Aspiring Software Engineer &bull; Open to Internships</span>
+          </div>
+
+          <h1
+            class="hero-enter font-display text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]"
+            style="--enter-delay: 90ms"
+          >
+            Aspiring Software Engineer Building AI &amp; Web Systems.
+          </h1>
+
+          <p
+            class="hero-enter mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg"
+            style="--enter-delay: 180ms"
+          >
+            I&apos;m <span class="font-medium text-zinc-100">Kartik Mathur</span>, a B.Tech Computer
+            Science undergraduate at <span class="text-zinc-200">Vellore Institute of Technology</span>.
+            Focused on building practical AI agent workflows, REST APIs, and responsive full-stack
+            web applications.
+          </p>
+
+          <div
+            class="hero-enter mt-8 flex flex-wrap items-center gap-3.5"
+            style="--enter-delay: 260ms"
+          >
+            <a
+              href="#work"
+              class="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#070a12] transition-all duration-200 hover:bg-zinc-200 hover:translate-y-[-1px]"
+            >
+              <span>View Projects</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+
+            <a
+              href="https://github.com/kartik200731mm-hue"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#0d111a]/80 px-5 py-3 text-sm font-medium text-zinc-200 transition-all duration-200 hover:border-white/30 hover:text-white"
+            >
+              <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/kartik-mathur-1695983a9"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-transparent px-5 py-3 text-sm font-medium text-zinc-300 transition-colors hover:border-white/25 hover:text-white"
+            >
+              <span>LinkedIn</span>
+              <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+              </svg>
+            </a>
+          </div>
+
+          <div
+            class="hero-enter mt-10 grid grid-cols-1 gap-5 border-t border-white/10 pt-6 sm:grid-cols-3 sm:max-w-xl"
+            style="--enter-delay: 340ms"
+          >
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-wider text-zinc-500">Title</p>
+              <p class="mt-1 text-sm font-medium text-zinc-200">Aspiring Software Engineer</p>
+            </div>
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-wider text-zinc-500">Focus</p>
+              <p class="mt-1 text-sm font-medium text-zinc-200">AI Agents &amp; Full-Stack</p>
+            </div>
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-wider text-zinc-500">Institution</p>
+              <p class="mt-1 text-sm font-medium text-zinc-200">Vellore Institute of Technology</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div
+            class="hero-enter surface-card relative mx-auto max-w-sm overflow-hidden rounded-3xl p-3"
+            style="--enter-delay: 180ms"
+          >
+            <div class="relative overflow-hidden rounded-2xl bg-[#080c14]">
+              <img
+                src="assets/kartik-mathur.jpg"
+                alt="Portrait of Kartik Mathur"
+                class="aspect-[4/5] w-full object-cover object-top transition-transform duration-700 hover:scale-[1.02]"
+              />
+              <div
+                class="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#070a12] via-[#070a12]/70 to-transparent"
+              ></div>
+              <div class="absolute inset-x-4 bottom-4 flex items-end justify-between gap-2">
+                <div>
+                  <p class="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
+                    Vellore Institute of Technology
+                  </p>
+                  <p class="mt-0.5 font-display text-lg font-semibold text-white">Kartik Mathur</p>
+                </div>
+                <span
+                  class="shrink-0 rounded-full border border-white/15 bg-[#070a12]/85 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-zinc-200 backdrop-blur-md"
+                >
+                  B.Tech CSE
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+      <div class="reveal flex flex-col justify-between gap-6 border-b border-white/10 pb-8 md:flex-row md:items-end">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-zinc-400">01 &mdash; Selected Work</p>
+          <h2 class="mt-2 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+            Featured Projects
+          </h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects">
+          <button
+            type="button"
+            class="filter-btn active rounded-full border border-white/15 bg-white px-4 py-1.5 text-xs font-semibold text-[#070a12] transition"
+            data-filter="all"
+          >
+            All (4)
+          </button>
+          <button
+            type="button"
+            class="filter-btn rounded-full border border-white/10 bg-[#0d111a]/80 px-4 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-white/25 hover:text-white"
+            data-filter="ai"
+          >
+            AI &amp; Agents
+          </button>
+          <button
+            type="button"
+            class="filter-btn rounded-full border border-white/10 bg-[#0d111a]/80 px-4 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-white/25 hover:text-white"
+            data-filter="web"
+          >
+            Full-Stack &amp; APIs
+          </button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="mt-10 grid gap-8 md:grid-cols-2">
+        <article
+          class="project-card reveal surface-card group flex flex-col overflow-hidden rounded-3xl p-4"
+          data-category="ai web"
+        >
+          <button
+            type="button"
+            class="lightbox-trigger relative overflow-hidden rounded-2xl border border-white/10 bg-[#080c14] text-left focus:outline-none focus:ring-2 focus:ring-white/40"
+            data-img="assets/fit-ai.jpg"
+            data-title="Fit AI — Smart Diet and Fitness Coach"
+          >
+            <img
+              src="assets/fit-ai.jpg"
+              alt="Fit AI Smart Fitness Coach dashboard interface"
+              class="aspect-[16/10] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+              loading="lazy"
+            />
+            <span
+              class="absolute right-3 top-3 rounded-full border border-white/15 bg-[#070a12]/85 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-zinc-200 backdrop-blur-md"
+            >
+              Live
+            </span>
+          </button>
+
+          <div class="flex flex-1 flex-col justify-between px-2 pt-5 pb-2">
+            <div>
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="font-display text-xl font-semibold text-white">
+                  Fit AI &mdash; Smart Diet &amp; Fitness Coach
+                </h3>
+                <span class="font-mono text-xs text-zinc-500">01</span>
+              </div>
+              <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                AI-assisted fitness and nutrition platform featuring personalized workout scheduling,
+                daily macronutrient tracking, hydration monitoring, BMI insights, and user
+                authentication.
+              </p>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
+              <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-zinc-300">
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">AI Coach</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">Authentication</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">Vercel</span>
+              </div>
+              <a
+                href="https://fit-ai-gold.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-[#070a12] transition hover:bg-zinc-200"
+              >
+                <span>Live Demo</span>
+                <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="project-card reveal surface-card group flex flex-col overflow-hidden rounded-3xl p-4"
+          data-category="ai"
+        >
+          <button
+            type="button"
+            class="lightbox-trigger relative overflow-hidden rounded-2xl border border-white/10 bg-[#080c14] text-left focus:outline-none focus:ring-2 focus:ring-white/40"
+            data-img="assets/studymate-agent.png"
+            data-title="StudyMate AI Agent — Autonomous Revision Workspace"
+          >
+            <img
+              src="assets/studymate-agent.png"
+              alt="StudyMate AI Agent autonomous academic workspace interface"
+              class="aspect-[16/10] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+              loading="lazy"
+            />
+            <span
+              class="absolute right-3 top-3 rounded-full border border-white/15 bg-[#070a12]/85 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-zinc-200 backdrop-blur-md"
+            >
+              Live
+            </span>
+          </button>
+
+          <div class="flex flex-1 flex-col justify-between px-2 pt-5 pb-2">
+            <div>
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="font-display text-xl font-semibold text-white">
+                  StudyMate AI Agent
+                </h3>
+                <span class="font-mono text-xs text-zinc-500">02</span>
+              </div>
+              <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                Autonomous student companion agent engineered for structured academic content
+                breakdown, executive lecture summaries, practice quizzes, and context-aware
+                revision workflows.
+              </p>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
+              <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-zinc-300">
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">AI Agent</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">LLM Pipeline</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">Vercel</span>
+              </div>
+              <a
+                href="https://study-flow-ai-agent.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-[#070a12] transition hover:bg-zinc-200"
+              >
+                <span>Live Demo</span>
+                <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="project-card reveal surface-card group flex flex-col overflow-hidden rounded-3xl p-4"
+          data-category="ai web"
+        >
+          <button
+            type="button"
+            class="lightbox-trigger relative overflow-hidden rounded-2xl border border-white/10 bg-[#080c14] text-left focus:outline-none focus:ring-2 focus:ring-white/40"
+            data-img="assets/climate-shield.jpg"
+            data-title="ClimateShield — Environmental Risk Intelligence"
+          >
+            <img
+              src="assets/climate-shield.jpg"
+              alt="ClimateShield environmental risk evaluation platform"
+              class="aspect-[16/10] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+              loading="lazy"
+            />
+            <span
+              class="absolute right-3 top-3 rounded-full border border-white/15 bg-[#070a12]/85 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-zinc-200 backdrop-blur-md"
+            >
+              Live
+            </span>
+          </button>
+
+          <div class="flex flex-1 flex-col justify-between px-2 pt-5 pb-2">
+            <div>
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="font-display text-xl font-semibold text-white">
+                  ClimateShield
+                </h3>
+                <span class="font-mono text-xs text-zinc-500">03</span>
+              </div>
+              <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                Environmental risk evaluation platform integrating real-time weather telemetry APIs
+                with multi-criteria safety indexing and AI-assisted advisory briefings.
+              </p>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
+              <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-zinc-300">
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">Weather APIs</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">Risk Indexing</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">Vercel</span>
+              </div>
+              <a
+                href="https://climate-shield-eight.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-[#070a12] transition hover:bg-zinc-200"
+              >
+                <span>Live Demo</span>
+                <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="project-card reveal surface-card group flex flex-col justify-between overflow-hidden rounded-3xl p-6"
+          data-category="ai web"
+        >
+          <div>
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+              <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-zinc-300">
+                AI Workspace
+              </span>
+              <span class="font-mono text-xs text-zinc-500">04</span>
+            </div>
+
+            <h3 class="mt-6 font-display text-2xl font-semibold text-white">
+              Synapse Notes
+            </h3>
+            <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+              AI-powered academic workspace designed for university students, featuring smart note
+              synthesis, key takeaway extraction, flashcard generation, and modular API
+              integration.
+            </p>
+
+            <div class="mt-6 rounded-2xl border border-white/10 bg-[#080c14] p-4 font-mono text-xs text-zinc-300">
+              <p class="text-zinc-500">Workflow Overview</p>
+              <p class="mt-2">01. Ingest lecture material and syllabus structure</p>
+              <p class="mt-1">02. Synthesize executive summaries and key notes</p>
+              <p class="mt-1">03. Generate structured quizzes and recall flashcards</p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
+            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-zinc-300">
+              <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">Note Synthesis</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">REST API</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5">Student UX</span>
+            </div>
+            <a
+              href="https://github.com/kartik200731mm-hue"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-medium text-zinc-200 transition hover:border-white/30 hover:text-white"
+            >
+              <span>View GitHub</span>
+              <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+      <div class="reveal flex flex-col justify-between gap-4 border-b border-white/10 pb-8 md:flex-row md:items-end">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-zinc-400">02 &mdash; Technical Skills</p>
+          <h2 class="mt-2 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+            Skills &amp; Technologies
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-zinc-400">
+          Core languages, frameworks, and AI workflows I use to design and ship software.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2">
+        <div class="reveal surface-card rounded-3xl p-7">
+          <div class="flex items-center justify-between border-b border-white/10 pb-4">
+            <h3 class="font-display text-lg font-semibold text-white">AI &amp; Agentic Systems</h3>
+            <span class="font-mono text-xs text-zinc-500">01</span>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+            Building structured LLM pipelines, multi-step agent workflows, and reliable prompt systems.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="skill-pill">Autonomous AI Agents</span>
+            <span class="skill-pill">LLM Pipelines</span>
+            <span class="skill-pill">Prompt Engineering</span>
+            <span class="skill-pill">Context Management</span>
+            <span class="skill-pill">Structured API Outputs</span>
+          </div>
+        </div>
+
+        <div class="reveal surface-card rounded-3xl p-7">
+          <div class="flex items-center justify-between border-b border-white/10 pb-4">
+            <h3 class="font-display text-lg font-semibold text-white">Full-Stack Web &amp; Backend</h3>
+            <span class="font-mono text-xs text-zinc-500">02</span>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+            Developing responsive interfaces, RESTful APIs, and authenticated web deployments.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Express.js</span>
+            <span class="skill-pill">RESTful APIs</span>
+            <span class="skill-pill">HTML5 &amp; CSS3</span>
+            <span class="skill-pill">Tailwind CSS</span>
+            <span class="skill-pill">JavaScript (ES6+)</span>
+            <span class="skill-pill">Vercel</span>
+          </div>
+        </div>
+
+        <div class="reveal surface-card rounded-3xl p-7">
+          <div class="flex items-center justify-between border-b border-white/10 pb-4">
+            <h3 class="font-display text-lg font-semibold text-white">Languages &amp; Core CS</h3>
+            <span class="font-mono text-xs text-zinc-500">03</span>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+            Strong grounding in object-oriented design, algorithmic problem solving, and clean code.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Data Structures &amp; Algorithms</span>
+            <span class="skill-pill">Object-Oriented Programming</span>
+            <span class="skill-pill">Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="reveal surface-card rounded-3xl p-7">
+          <div class="flex items-center justify-between border-b border-white/10 pb-4">
+            <h3 class="font-display text-lg font-semibold text-white">Developer Tools &amp; APIs</h3>
+            <span class="font-mono text-xs text-zinc-500">04</span>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+            Everyday tooling for version control, external API integration, and rapid iteration.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="skill-pill">Git &amp; GitHub</span>
+            <span class="skill-pill">Weather &amp; Telemetry APIs</span>
+            <span class="skill-pill">Postman</span>
+            <span class="skill-pill">Responsive UI Design</span>
+            <span class="skill-pill">VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+      <div class="reveal surface-card rounded-3xl p-8 sm:p-10">
+        <div class="grid gap-10 lg:grid-cols-12 lg:items-center">
+          <div class="lg:col-span-7">
+            <p class="font-mono text-xs uppercase tracking-widest text-zinc-400">03 &mdash; Background</p>
+            <h2 class="mt-2 font-display text-3xl font-semibold tracking-tight text-white">
+              Aspiring Software Engineer Focused on Practical Execution.
+            </h2>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-400 sm:text-base">
+              Pursuing a B.Tech in Computer Science and Engineering at
+              <span class="text-zinc-200">Vellore Institute of Technology</span> (Batch 2025&ndash;2029).
+              I enjoy solving algorithmic problems in Java, building AI-powered tools, and shipping
+              clean full-stack web applications from scratch.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl border border-white/10 bg-[#080c14] p-5 font-mono text-xs">
+              <div class="flex items-center justify-between border-b border-white/10 pb-3 text-zinc-500">
+                <span>profile.json</span>
+                <span>India &bull; IST</span>
+              </div>
+              <dl class="mt-4 space-y-3">
+                <div class="flex justify-between gap-4">
+                  <dt class="text-zinc-500">Institution</dt>
+                  <dd class="text-right text-zinc-200">Vellore Institute of Technology</dd>
+                </div>
+                <div class="flex justify-between gap-4">
+                  <dt class="text-zinc-500">Program</dt>
+                  <dd class="text-right text-zinc-200">B.Tech in Computer Science</dd>
+                </div>
+                <div class="flex justify-between gap-4">
+                  <dt class="text-zinc-500">Batch</dt>
+                  <dd class="text-right text-zinc-200">2025 &ndash; 2029</dd>
+                </div>
+                <div class="flex justify-between gap-4">
+                  <dt class="text-zinc-500">Title</dt>
+                  <dd class="text-right text-zinc-200">Aspiring Software Engineer</dd>
+                </div>
+                <div class="flex justify-between gap-4">
+                  <dt class="text-zinc-500">Focus</dt>
+                  <dd class="text-right text-zinc-200">AI Agents &amp; Full-Stack Web</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="mx-auto max-w-6xl px-5 pt-10 pb-24 sm:px-8">
+      <div class="reveal surface-card rounded-3xl p-8 text-center sm:p-14">
+        <p class="font-mono text-xs uppercase tracking-widest text-zinc-400">04 &mdash; Contact</p>
+        <h2 class="mt-3 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+          Get in Touch
+        </h2>
+        <p class="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+          Open to software engineering internships, AI projects, and developer collaborations.
+          Feel free to reach out directly.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+          <a
+            href="mailto:kartik.25bce11381@vitbhopal.ac.in"
+            class="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#070a12] transition hover:bg-zinc-200"
+          >
+            <span>Send Email</span>
+          </a>
+
+          <button
+            type="button"
+            class="copy-btn inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#080c14] px-5 py-3 font-mono text-xs text-zinc-200 transition hover:border-white/30 hover:text-white"
+            data-copy="kartik.25bce11381@vitbhopal.ac.in"
+          >
+            <span>kartik.25bce11381@vitbhopal.ac.in</span>
+            <span class="text-zinc-500">Copy</span>
+          </button>
+
+          <button
+            type="button"
+            class="copy-btn inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#080c14] px-5 py-3 font-mono text-xs text-zinc-200 transition hover:border-white/30 hover:text-white"
+            data-copy="+91 9754116086"
+          >
+            <span>+91 9754116086</span>
+            <span class="text-zinc-500">Copy</span>
+          </button>
+        </div>
+
+        <div class="mt-8 flex items-center justify-center gap-6 text-sm text-zinc-400">
+          <a
+            href="https://www.linkedin.com/in/kartik-mathur-1695983a9"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="transition hover:text-white"
+          >
+            LinkedIn
+          </a>
+          <span class="text-zinc-700">&bull;</span>
+          <a
+            href="https://github.com/kartik200731mm-hue"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="transition hover:text-white"
+          >
+            GitHub
+          </a>
+          <span class="text-zinc-700">&bull;</span>
+          <a
+            href="https://fit-ai-gold.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="transition hover:text-white"
+          >
+            Fit AI Live
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 border-t border-white/10 py-8">
+    <div
+      class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 text-xs text-zinc-500 sm:flex-row sm:px-8"
+    >
+      <p class="font-mono">&copy; <span id="year"></span> Kartik Mathur. All rights reserved.</p>
+      <p class="font-mono">Vellore Institute of Technology &bull; India</p>
+    </div>
+  </footer>
+
+  <div
+    id="lightbox"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-[#070a12]/90 p-4 backdrop-blur-md"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+  >
+    <div class="relative w-full max-w-4xl rounded-3xl border border-white/15 bg-[#080c14] p-3 sm:p-4">
+      <div class="mb-3 flex items-center justify-between px-2">
+        <p id="lightbox-title" class="font-display text-sm font-medium text-white sm:text-base"></p>
+        <button
+          id="lightbox-close"
+          type="button"
+          class="rounded-full border border-white/15 bg-white/5 px-3 py-1 font-mono text-xs text-zinc-300 transition hover:bg-white/10 hover:text-white"
+        >
+          ESC / Close
+        </button>
+      </div>
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        class="max-h-[78vh] w-full rounded-2xl border border-white/10 bg-[#070a12] object-contain"
+      />
+    </div>
+  </div>
+
+  <div
+    id="toast"
+    class="pointer-events-none fixed bottom-6 right-6 z-50 translate-y-4 rounded-full border border-white/15 bg-[#0d111a] px-4 py-2 font-mono text-xs text-white opacity-0 shadow-2xl transition-all duration-200"
+    role="status"
+    aria-live="polite"
+  >
+    Copied to clipboard
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
